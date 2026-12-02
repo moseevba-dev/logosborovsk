@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Все расписания необходимых автобусов</title>
+<meta name="description" content="Как добраться до колледжа в Боровске: маршруты из Балабаново, Обнинска и Ермолино, расписания автобусов.">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='dark'?'dark':'light'}catch(e){}</script>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="sticky" style="border-bottom:1px solid var(--neutral);">
+  <div class="wrap flex items-center justify-between gap-4 py-3">
+    <div class="flex items-center gap-3">
+      <a href="index.html" class="btn-outline" aria-label="Вернуться на главную">&#8592; Назад</a>
+      <a href="#top" class="inline-flex items-center gap-2 font-bold" style="font-family:'Manrope','Onest',sans-serif;color:var(--text)">Маршруты до колледжа</a>
+    </div>
+    <button type="button" class="btn-outline" id="themeBtn" aria-label="Включить тёмную тему">Тёмная</button>
+  </div>
+</header>
+<main>
+  <section id="top" class="section">
+    <div class="wrap max-w-3xl">
+      <a href="index.html" class="back-link inline-flex items-center gap-2 font-semibold">&#8592; На первую страницу</a>
+      <h1 class="mt-6 font-extrabold" style="font-size:clamp(36px,6vw,60px)">Все расписания необходимых автобусов</h1>
+      <h2 class="mt-12 font-bold" style="font-size:clamp(24px,4vw,36px)">Расписание автобуса № 101</h2>
+      <img src="images/schedule-101.png" alt="Расписание автобуса Боровск — Балабаново" class="mt-6 w-full rounded-lg">
+      <p class="mt-2 text-xs break-words">Источник: <a href="https://borovsk.gosuslugi.ru/deyatelnost/napravleniya-deyatelnosti/dorogi-obschestvennyy-transport/" target="_blank" rel="noopener noreferrer" class="underline">https://borovsk.gosuslugi.ru/deyatelnost/napravleniya-deyatelnosti/dorogi-obschestvennyy-transport/</a></p>
+      <h2 class="mt-12 font-bold" style="font-size:clamp(24px,4vw,36px)">Расписание автобуса 220</h2>
+        <div class="mt-6 flex flex-row cols items-start gap-4">
+          <div class="card min-w-0 flex-1 basis-0 w-1/2 rounded-2xl border p-4">
+            <h3 class="font-bold">Остановки автобуса № 220 (Обнинск — Боровск)</h3>
+            <ol class="mt-3 list-decimal space-y-1 pl-6 text-sm">
+              <li>ТРЦ «Триумф-Плаза»</li>
+              <li>Музыкальная школа</li>
+              <li>Улица Энгельса</li>
+              <li>Фора-Банк</li>
+              <li>Белкино</li>
+              <li>5-й квартал</li>
+              <li>3-й квартал</li>
+              <li>Экодолье, северный въезд</li>
+              <li>Поворот на Кривское</li>
+              <li>Поворот на Вашутино</li>
+              <li>СНТ «Кривское»</li>
+              <li>Кладбище</li>
+              <li>Санаторий «Полёт»</li>
+              <li>Сады «Лесное»</li>
+              <li>Свалка</li>
+              <li>Храм</li>
+              <li>Тимашово</li>
+              <li>Уваровское</li>
+              <li>ДРСУ</li>
+              <li>Молокозавод</li>
+              <li>Магазин «Фуршет»</li>
+              <li>Улица Мира</li>
+              <li>Автостанция Боровск</li>
+            </ol>
+          </div>
+          <div class="card min-w-0 flex-1 basis-0 w-1/2 rounded-2xl border p-4">
+            <h3 class="font-bold">Время отправления и прибытия</h3>
+            <ul class="mt-3 space-y-1 text-sm">
+              <li>07:00 (Музыкальная школа) — прибытие ~07:35</li>
+              <li>08:10 (ТРЦ «Триумф-Плаза») — прибытие ~08:45</li>
+              <li>09:00 — прибытие ~09:45</li>
+              <li>10:00 — прибытие ~10:45</li>
+              <li>12:00 — прибытие ~12:45</li>
+              <li>12:55 — прибытие ~13:40</li>
+              <li>13:55 — прибытие ~14:40</li>
+              <li>14:55 — прибытие ~15:40</li>
+              <li>16:05 — прибытие ~16:50</li>
+              <li>17:00 — прибытие ~17:35</li>
+              <li>18:10 — прибытие ~18:55</li>
+              <li>18:55 — прибытие ~19:40</li>
+              <li>20:00 — прибытие ~20:45</li>
+              <li>20:40 — прибытие ~21:25</li>
+            </ul>
+          </div>
+        </div>
+    </div>
+  </section>
+</main>
+<footer id="tips" class="py-12" style="border-top:1px solid color-mix(in srgb, var(--text) 8%, transparent);background:var(--neutral);">
+  <div class="wrap flex flex-col gap-6 sm:flex-row sm:justify-between">
+    <div>
+      <p class="text-xl font-bold" style="font-family:'Manrope','Onest',sans-serif">Маршруты до колледжа</p>
+      <address class="mt-2 max-w-sm not-italic" style="font-style:normal">
+        Калужская область,<br>
+        М.р-н Боровский,<br>
+        г.п. город Боровск,<br>
+        г. Боровск, мкр Роща, ул. Большая, д.1
+      </address>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('themeBtn');if(!b)return;
+  var d=document.documentElement.dataset.theme==='dark';
+  function paint(){b.textContent=d?'Светлая':'Тёмная';b.setAttribute('aria-label',d?'Включить светлую тему':'Включить тёмную тему');}
+  b.addEventListener('click',function(){d=!d;document.documentElement.dataset.theme=d?'dark':'light';try{localStorage.setItem('theme',d?'dark':'light')}catch(e){}paint();});
+  paint();
+})();
+</script>
+</body>
+</html>

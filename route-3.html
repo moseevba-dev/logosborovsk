@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Маршрут Ермолино — Логос</title>
+<meta name="description" content="Как добраться до колледжа в Боровске: маршруты из Балабаново, Обнинска и Ермолино, расписания автобусов.">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='dark'?'dark':'light'}catch(e){}</script>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="sticky" style="border-bottom:1px solid var(--neutral);">
+  <div class="wrap flex items-center justify-between gap-4 py-3">
+    <div class="flex items-center gap-3">
+      <a href="index.html" class="btn-outline" aria-label="Вернуться на главную">&#8592; Назад</a>
+      <a href="#top" class="inline-flex items-center gap-2 font-bold" style="font-family:'Manrope','Onest',sans-serif;color:var(--text)">Маршруты до колледжа</a>
+    </div>
+    <button type="button" class="btn-outline" id="themeBtn" aria-label="Включить тёмную тему">Тёмная</button>
+  </div>
+</header>
+<main>
+  <section id="top" class="section">
+    <div class="wrap max-w-3xl">
+      <a href="index.html" class="back-link inline-flex items-center gap-2 font-semibold">&#8592; На первую страницу</a>
+      <h1 class="mt-6 font-extrabold" style="font-size:clamp(36px,6vw,60px)">3. Маршрут: Ермолино — Логос</h1>
+        <p class="mt-3 text-sm">
+          Если вам нужно какое-либо расписание на автобус, то
+          <a aria-label="Нажмите сюда, чтобы открыть все расписания автобусов" href="schedules.html" class="font-semibold underline">нажмите сюда</a>
+        </p>
+      <p class="mt-4 text-sm">Как выглядит остановка «Поворот на Ермолино»:</p>
+      <img src="images/stop-ermolino.jpg" alt="Остановка «Поворот на Ермолино»" class="mt-3 w-full">
+      <h2 class="mt-8 font-bold" style="font-size:clamp(24px,4vw,34px)">Как добраться от Ермолино до остановки «Рябушки» (Боровск)</h2>
+      <p class="mt-4 text-lg">До остановки «Рябушки» можно доехать на автобусе:</p>
+      <p class="mt-3 text-lg"><strong>Автобус № 101</strong> (маршрут Балабаново — Боровск): заезжает в Ермолино (у поворота) и следует до «Рябушек». Время в пути — примерно 4 минуты. Ходит ежедневно.</p>
+      <p class="mt-6 text-lg">Доехать до Рябушек вы можете, воспользовавшись картой с маршрутом от Рябушек до Логоса.</p>
+      <div class="mt-6 w-full overflow-hidden rounded-lg">
+        <iframe title="Маршрут от остановки Рябушки до колледжа Логос на Яндекс Картах" src="https://yandex.ru/map-widget/v1/?ll=36.545178%2C55.217696&mode=routes&rtext=55.220739%2C36.541759~55.214934%2C36.536958&rtt=pd&ruri=ymapsbm1%3A%2F%2Ftransit%2Fstop%3Fid%3Dstop__10145571~ymapsbm1%3A%2F%2Forg%3Foid%3D137456480461&z=16.37" width="560" height="400" allowfullscreen style="width:100%;height:400px;border:0"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="tips" class="py-12" style="border-top:1px solid color-mix(in srgb, var(--text) 8%, transparent);background:var(--neutral);">
+  <div class="wrap flex flex-col gap-6 sm:flex-row sm:justify-between">
+    <div>
+      <p class="text-xl font-bold" style="font-family:'Manrope','Onest',sans-serif">Маршруты до колледжа</p>
+      <address class="mt-2 max-w-sm not-italic" style="font-style:normal">
+        Калужская область,<br>
+        М.р-н Боровский,<br>
+        г.п. город Боровск,<br>
+        г. Боровск, мкр Роща, ул. Большая, д.1
+      </address>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('themeBtn');if(!b)return;
+  var d=document.documentElement.dataset.theme==='dark';
+  function paint(){b.textContent=d?'Светлая':'Тёмная';b.setAttribute('aria-label',d?'Включить светлую тему':'Включить тёмную тему');}
+  b.addEventListener('click',function(){d=!d;document.documentElement.dataset.theme=d?'dark':'light';try{localStorage.setItem('theme',d?'dark':'light')}catch(e){}paint();});
+  paint();
+})();
+</script>
+</body>
+</html>

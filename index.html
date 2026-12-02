@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Маршруты до колледжа в Боровске — Балабаново, Обнинск, Ермолино</title>
+<meta name="description" content="Как добраться до колледжа в Боровске: маршруты из Балабаново, Обнинска и Ермолино, расписания автобусов.">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='dark'?'dark':'light'}catch(e){}</script>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="sticky" style="border-bottom:1px solid var(--neutral);">
+  <div class="wrap flex items-center justify-between gap-4 py-3">
+    <div class="flex items-center gap-3">
+      
+      <a href="#top" class="inline-flex items-center gap-2 font-bold" style="font-family:'Manrope','Onest',sans-serif;color:var(--text)">Маршруты до колледжа</a>
+    </div>
+    <button type="button" class="btn-outline" id="themeBtn" aria-label="Включить тёмную тему">Тёмная</button>
+  </div>
+</header>
+<main>
+  <section id="top" class="section" style="padding-bottom:16px;">
+    <div class="wrap flex flex-col items-center gap-10 lg:flex-row">
+      <div class="flex-1">
+        <h1 class="font-extrabold" style="font-size:clamp(40px,7vw,68px)">Как добраться до колледжа в Боровске</h1>
+        <p class="mt-5 max-w-xl text-lg">Четыре маршрута: Балабаново, Боровск, Обнинск, Ермолино — на картах, с временем в пути и фотографиями.</p>
+      </div>
+    </div>
+    <div class="wrap mt-12">
+      <img src="images/college.jpg" alt="Здание колледжа в Боровске" class="hero-img">
+    </div>
+  </section>
+  <div class="wrap flex flex-col gap-4 pb-12">
+    <a
+      href="schedules.html"
+      class="inline-flex w-full justify-center rounded-xl px-6 py-3 font-semibold sm:w-fit"
+      style="background:var(--kz-inline-color-1);color:var(--kz-inline-color-2)"
+    >Все расписания необходимых автобусов</a>
+    <div class="flex flex-wrap gap-4">
+      <a href="route-1.html" class="inline-flex rounded-xl px-6 py-3 font-semibold" style="background:var(--primary);color:var(--on-primary)">Маршрут Балабаново - Логос</a>
+      <a href="route-2.html" class="inline-flex rounded-xl px-6 py-3 font-semibold" style="background:var(--primary);color:var(--on-primary)">Маршрут Обнинск - Логос</a>
+      <a href="route-3.html" class="inline-flex rounded-xl px-6 py-3 font-semibold" style="background:var(--primary);color:var(--on-primary)">Маршрут Ермолино - Логос</a>
+    </div>
+  </div>
+</main>
+<footer id="tips" class="py-12" style="border-top:1px solid color-mix(in srgb, var(--text) 8%, transparent);background:var(--neutral);">
+  <div class="wrap flex flex-col gap-6 sm:flex-row sm:justify-between">
+    <div>
+      <p class="text-xl font-bold" style="font-family:'Manrope','Onest',sans-serif">Маршруты до колледжа</p>
+      <address class="mt-2 max-w-sm not-italic" style="font-style:normal">
+        Калужская область,<br>
+        М.р-н Боровский,<br>
+        г.п. город Боровск,<br>
+        г. Боровск, мкр Роща, ул. Большая, д.1
+      </address>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('themeBtn');if(!b)return;
+  var d=document.documentElement.dataset.theme==='dark';
+  function paint(){b.textContent=d?'Светлая':'Тёмная';b.setAttribute('aria-label',d?'Включить светлую тему':'Включить тёмную тему');}
+  b.addEventListener('click',function(){d=!d;document.documentElement.dataset.theme=d?'dark':'light';try{localStorage.setItem('theme',d?'dark':'light')}catch(e){}paint();});
+  paint();
+})();
+</script>
+</body>
+</html>
